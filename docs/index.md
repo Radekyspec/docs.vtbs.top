@@ -27,7 +27,7 @@
 * ### **查询审核状态**
     * [我的提交怎么样了？](./status/status.md)
 
-* ### **收录标准**
+* ### **收录和删除标准**
     * [VTB 收录标准](./criterion/add-person.md)
     * [VTB 删除标准](./criterion/delete-person.md)
     * [社团收录标准](./criterion/add-group.md)

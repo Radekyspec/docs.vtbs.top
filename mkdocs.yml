@@ -1,4 +1,5 @@
 site_name: submit.vtbs.moe 保姆级食用手册
+site_url: https://docs.vtbs.top
 repo_url: https://github.com/dd-center/vdb
 repo_name: "vdb: Vtuber Database"
 
@@ -20,6 +21,9 @@ theme:
     - navigation.footer
     - navigation.indexes
     - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.preview
+    - navigation.instant.progress
     # - navigation.prune
     - navigation.sections
     - navigation.tabs
@@ -57,14 +61,14 @@ theme:
 nav:
   - 首页: index.md
   - VTB添加指北:
-      - 收录与删除标准: wiki/criterion.md
       - 准备工作: wiki/prepare.md
       - 查重: wiki/duplicate.md
       - 创建并提交vtb: wiki/create.md
       - 创建并提交社团: wiki/create-group.md
   - 我的提交怎么样了？:
       - 查询我的请求状态: status/status.md
-  - 收录标准:
+  - 收录和删除标准:
+      - 收录和删除标准: wiki/criterion.md
       - VTB收录标准: criterion/add-person.md
       - VTB删除标准: criterion/delete-person.md
       - 社团收录标准: criterion/add-group.md
